@@ -40,3 +40,7 @@ The build has to be up to date first. After a build that signed the bundle, the 
 - Swift 6.4.4 (swiftlang-6.4.4.3.6), Xcode 27.3 (27C47)
 - Also swift-DEVELOPMENT-SNAPSHOT-2026-12-11-a, and `main` of SwiftPM (9c10fab) and Swift Build (cf88f0e) on December 22
 - macOS 27.2, arm64
+
+## Issue
+
+https://github.com/swiftlang/swift-build/issues/2119
